@@ -13,7 +13,7 @@ export async function syncDesign(url, options = {}) {
 
   const current = await extractDesignLanguage(url, options);
   const history = getHistory(url);
-  const previous = history.length > 1 ? history[history.length - 2] : null;
+  const previous = history.length > 0 ? history[history.length - 1] : null;
 
   const changes = [];
 
