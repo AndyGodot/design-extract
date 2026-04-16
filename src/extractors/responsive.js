@@ -34,7 +34,7 @@ export async function captureResponsive(url, options = {}) {
         // Collect key metrics at this viewport
         const headings = {};
         for (let i = 1; i <= 3; i++) {
-          const h = document.querySelector(`h1, h2, h3`.split(',')[i - 1]);
+          const h = document.querySelector(`h${i}`);
           if (h) {
             const hcs = getComputedStyle(h);
             headings[`h${i}`] = { fontSize: hcs.fontSize, lineHeight: hcs.lineHeight };
